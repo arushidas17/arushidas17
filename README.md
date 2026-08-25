@@ -55,13 +55,6 @@
   Problem Solving
 </p>
 
-<h2>📊 GitHub Analysis</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arushidas17&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arushidas17&layout=compact&theme=default&hide_border=true" alt="Top Languages">
-</p>
 
 <p align="center">
   ⭐ Thanks for visiting my profile!
